@@ -35,9 +35,11 @@ scripts/run_all_tracks.sh   batch run over configs/tracks_filtered.txt
 notebooks/              00_sliderule_data, 01_load_and_preprocess, 02_clusters,
                         03_bluff_and_gie, 04_run_tracks (committed with outputs)
 figures/                README images
+paper/                  scripts/ (code that makes the paper figures), figures/ (their outputs)
 dashboard/              Streamlit app: app.py (Overview) + pages/1-3, data_loader.py;
                         data in dashboard/data/ (parquet exports + pipeline_stages/ CSVs)
 outputs/                run results (gitignored)
+outputs_tables/         committed copy of the result tables
 src/is2retreat/
   config.py             Params (all parameters + defaults) and Paths; load_config()
   inputs.py             UTM zone per track, bluff shoreline, beams from cache or SlideRule
