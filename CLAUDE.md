@@ -34,7 +34,7 @@ inputs/                 coastline_NSAK_3.shp (bluff coast, CoastType==1),
 scripts/run_all_tracks.sh   batch run over configs/tracks_filtered.txt
 notebooks/              00_sliderule_data, 01_load_and_preprocess, 02_clusters,
                         03_bluff_and_gie, 04_run_tracks (committed with outputs)
-pictures/               README images
+figures/                README images
 dashboard/              Streamlit app: app.py (Overview) + pages/1-3, data_loader.py;
                         data in dashboard/data/ (parquet exports + pipeline_stages/ CSVs)
 outputs/                run results (gitignored)

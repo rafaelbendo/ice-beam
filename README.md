@@ -4,7 +4,7 @@ A Python framework to quantify coastal bluff change using ICESat-2 (ATL06) eleva
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ice-beam.streamlit.app/) **Interactive dashboard:** https://ice-beam.streamlit.app/
 
 <p align="center">
-	<img src="pictures/A106AK_IMG_9549.jpg" alt="Aerial view of an eroding permafrost bluff on the Arctic coast of Alaska" width="700">
+	<img src="figures/A106AK_IMG_9549.jpg" alt="Aerial view of an eroding permafrost bluff on the Arctic coast of Alaska" width="700">
 </p>
 
 # Purpose
@@ -42,13 +42,13 @@ The main goal is to use reliable, post-processed ICESat-2 data to quantify coast
 Ideally, every cycle of a track passes over the same place on the coast, so we could build profiles like the one below and measure erosion directly.
 
 <p align="center">
-	<img src="pictures/profile.png" alt="Ideal case: repeated elevation profiles over the same bluff" width="600">
+	<img src="figures/profile.png" alt="Ideal case: repeated elevation profiles over the same bluff" width="600">
 </p>
 
 In reality, ICESat-2 tracks have a horizontal offset between cycles that makes the data almost unusable as it is (see figure below).
 
 <p align="center">
-	<img src="pictures/offsetTrack.png" alt="Horizontal offset between repeat passes of the same ICESat-2 track" width="600">
+	<img src="figures/offsetTrack.png" alt="Horizontal offset between repeat passes of the same ICESat-2 track" width="600">
 </p>
 
 That is why this framework groups beams into the smallest possible clusters, so that beams over different coastal features, or too far apart, are never compared.
@@ -66,13 +66,13 @@ The pipeline needs three input layers. The North Slope versions are included in 
 ICESat-2 elevations are requested from SlideRule per track and cached locally; see `notebooks/00_sliderule_data.ipynb`. Tracks with no data or no bluff-shoreline crossing are skipped.
 
 <p align="center">
-	<img src="pictures/tracks.png" alt="ICESat-2 reference ground tracks over the North Slope of Alaska" width="600">
+	<img src="figures/tracks.png" alt="ICESat-2 reference ground tracks over the North Slope of Alaska" width="600">
 </p>
 
 # Workflow
 
 <p align="center">
-	<img src="pictures/ICE-BEAM_flowchart.png" alt="ICE-BEAM flowchart: initialization, preprocessing, processing (clustering and GIE correction) and assessment" width="800">
+	<img src="figures/ICE-BEAM_flowchart.png" alt="ICE-BEAM flowchart: initialization, preprocessing, processing (clustering and GIE correction) and assessment" width="800">
 </p>
 
 For each ICESat-2 track (RGT):
